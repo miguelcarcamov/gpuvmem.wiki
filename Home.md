@@ -1,16 +1,20 @@
 # What is GPUVMEM?
-GPUVMEM is a framework that allows radio astronomers to do a process called image synthesis. This process takes Fourier space data taken by radio-interferometer like ALMA, ATCA, VLA, or a set of radio-interferometers as EHT, and returns an image from a certain a radio source.
+
+Radio interferometers are an array of antennas capable of sampling the sky collecting radio signals from specific sources. Each antenna's signal is correlated with every other signal to produce sample of the sky image but on the Fourier domain. As it can be seen these noisy, irregular and sparse samples are a set of complex numbers in the uv plane called _visibilities_. The process of solving the problem of reconstruct an image from these data is called Image Synthesis.
+
 <p align="center">
   <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/alma.jpg" height="200">
   <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/array_of_arrays.jpg" height="200">
 </p>
-Radio interferometers are an array of antennas capable of sampling the sky collecting radio signals from specific sources. Each antenna's signal is correlated with every other signal to produce sample of the sky image but on the Fourier domain. As it can be seen these irregular and sparse samples are a set of complex numbers in the uv plane called _visibilities_.
+
+A naive approach to solve this problem would be to sample the Fourier domain at discrete points on a regular grid using the sampling function 
 
 <p align="center">
 <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/uv2.png" height="350" width="350">
 <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/uv2-gridding.png" height="350" width="350">
 </p>
 
+GPUVMEM is a framework that allows radio astronomers to do a process called image synthesis. This process takes Fourier space data taken by a radio-interferometer like ALMA, ATCA, VLA, or a set of radio-interferometers as EHT, and returns an image from a certain a radio source.
 
 <p align="center">
 <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/phi.png" height="50" width="350">
