@@ -10,5 +10,9 @@ GPUVMEM is a framework that allows radio astronomers to do a process called imag
 6. **Gridding to speed up the reconstructions**: Gridding is the process of resampling visibility data into a regular grid. Usually this is done convolving the data with a kernel to avoid aliasing. Although convolutional kernels are not yet implemented in GPUVMEM, the gridding process reduce the amount of data and speeds up the algorithm reducing computation time.
 7. **Multi-frequency support**: Spectral dependency can introduce strong effects into image synthesis. In this implementation we use the following image representation for multi-frequency synthesis:
 
+<p align="center">
+<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/latex_c03affdbc45a51307bd1e8c432e3d585.png" height="50" width="120">
+</p>
+
 
 # How do I install it?
