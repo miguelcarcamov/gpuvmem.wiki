@@ -25,6 +25,7 @@ GPUVMEM is a framework that allows radio astronomers to do a process called imag
 
 <p align="center">
 <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/mfs.png" height="50" width="120">
-</p>
+</p>,
+where I_{\nu_0} is the image at reference frequency and alpha is the spectral index image.
 
 # How do I install it?
