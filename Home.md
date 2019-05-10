@@ -1,5 +1,5 @@
 # What is GPUVMEM?
-GPUVMEM is a framework that allows radio astronomers to do a process called image synthesis. This process takes Fourier space data taken by radio-interferometer like ALMA, ATCA, VLA, or a set of radio-interferometers as EHT, and returns an image from a certain a radio source.
+GPUVMEM is a framework that allows radio astronomers to do a process called image synthesis. This process takes Fourier space data taken by a radio-interferometer like ALMA, ATCA, VLA, or a set of radio-interferometers as EHT, and returns an image from a certain a radio source.
 
 <p align="center">
   <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/alma.jpg" height="200">
