@@ -14,12 +14,12 @@ A naive approach to solve this problem would be to sample the Fourier domain at 
 </p>
 a weighting function W(u,v) and a convolution kernel C(u,v).
 
-If a an inverse Fourier transform of the gridded data is done then we would obtain a poor quality image due to the incomplete spatial sampling of the interferometric array. This image is called _dirty image_ and an example is shown below.
-
 <p align="center">
 <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/uv2.png" height="350" width="350">
 <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/uv2-gridding.png" height="350" width="350">
 </p>
+
+If a an inverse Fourier transform of the gridded data is done then we would obtain a poor quality image due to the incomplete spatial sampling of the interferometric array. This image is called _dirty image_ and an example is shown below.
 
 **GPUVMEM** is a framework that allows radio astronomers to do image synthesis using a Bayesian approach to solve the inverse problem. This process takes Fourier space data taken by a radio-interferometer like ALMA, ATCA, VLA, or a set of radio-interferometers as EHT, and returns an image from a certain a radio source.
 
