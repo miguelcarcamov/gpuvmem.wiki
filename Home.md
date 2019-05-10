@@ -21,7 +21,7 @@ If a an inverse Fourier transform of the gridded data is done then we would obta
 <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/uv2-gridding.png" height="350" width="350">
 </p>
 
-GPUVMEM is a framework that allows radio astronomers to do image synthesis using a Bayesian approach to solve the inverse problem. This process takes Fourier space data taken by a radio-interferometer like ALMA, ATCA, VLA, or a set of radio-interferometers as EHT, and returns an image from a certain a radio source.
+**GPUVMEM** is a framework that allows radio astronomers to do image synthesis using a Bayesian approach to solve the inverse problem. This process takes Fourier space data taken by a radio-interferometer like ALMA, ATCA, VLA, or a set of radio-interferometers as EHT, and returns an image from a certain a radio source.
 
 <p align="center">
 <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/phi.png" height="50" width="350">
