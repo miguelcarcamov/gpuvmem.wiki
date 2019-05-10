@@ -4,7 +4,7 @@ GPUVMEM is a framework that allows radio astronomers to do a process called imag
   <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/alma.jpg" height="200">
   <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/array_of_arrays.jpg" height="200">
 </p>
-Radio interferometers are an array of antennas capable of sampling the sky collecting radio signals from specific sources. Each antenna's signal is correlated with every other signal to produce sample of the sky image but on the Fourier domain. As it can be seen these irregular and sparse samples are a set of complex numbers in the uv plane called _visibilities_ .
+Radio interferometers are an array of antennas capable of sampling the sky collecting radio signals from specific sources. Each antenna's signal is correlated with every other signal to produce sample of the sky image but on the Fourier domain. As it can be seen these irregular and sparse samples are a set of complex numbers in the uv plane called _visibilities_.
 
 <p align="center">
 <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/uv2.png" height="350" width="350">
