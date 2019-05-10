@@ -1,6 +1,12 @@
 # What is GPUVMEM?
 GPUVMEM is a framework that allows radio astronomers to do a process called image synthesis. This process takes Fourier space data taken by radio-interferometer like ALMA, ATCA, VLA, or a set of radio-interferometers as EHT, and returns an image from a certain a radio source.
 
+<p align="center">
+<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/phi.png" height="50" width="350">
+</p>
+
+***
+
 # What are GPUVMEM's current features?
 1. **Object oriented Framework**: Object orientation makes easier the creation and building of a feature that you are interested in and plug that to the program.
 2. **Multi-GPU**: Radio datasets and memory are distributed between different GPU using the P2P approach.
@@ -11,7 +17,7 @@ GPUVMEM is a framework that allows radio astronomers to do a process called imag
 7. **Multi-frequency support**: Spectral dependency can introduce strong effects into image synthesis. In this implementation we use the following image representation for multi-frequency synthesis:
 
 <p align="center">
-<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/latex_c03affdbc45a51307bd1e8c432e3d585.png" height="50" width="120">
+<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/mfs.png" height="50" width="120">
 </p>
 
 # How do I install it?
