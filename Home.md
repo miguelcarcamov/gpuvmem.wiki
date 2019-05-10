@@ -7,7 +7,7 @@ Radio interferometers are an array of antennas capable of sampling the sky colle
   <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/array_of_arrays.jpg" height="200">
 </p>
 
-A naive approach to solve this problem would be to sample the Fourier domain at discrete points on a regular grid using the sampling function 
+A naive approach to solve this problem would be to sample the Fourier domain at discrete points on a regular grid (see next image on the right) using the sampling function 
 
 <p align="center">
 <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/sampling_function.png" height="50" width="250">
