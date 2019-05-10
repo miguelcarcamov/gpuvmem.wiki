@@ -7,7 +7,7 @@ GPUVMEM is a framework that allows radio astronomers to do a process called imag
 3. **Multi-Field/Mosaic support**: Mosaic images in interferometry allow the study of large scale objects in the sky. In this Bayesian approach we fit a single model image to the ensemble of all pointings.
 4. **Parameterized reconstruction**: Although GPUVMEM requires a few parameters, it does not require user assistance during algorithm iteration. In this sense, we say GPUVMEM is anunsupervised image synthesis algorithm.
 5. **Irregular-to-irregular approach**: An interpolation step is done to compute model visibilities from the Fourier transform of the image estimate and compare them directly with observed visibilities.
-6. **Gridding to speed up the reconstructions**:
-7. **Multi-frequency support**:
+6. **Gridding to speed up the reconstructions**: Gridding is the process of resampling visibility data into a regular grid. Usually this is done convolving the data with a kernel to avoid aliasing. Although convolutional kernels are not yet implemented in GPUVMEM, the gridding process reduce the amount of data and speeds up the algorithm reducing computation time.
+7. **Multi-frequency support**: 
 
 # How do I install it?
