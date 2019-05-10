@@ -7,14 +7,21 @@ Radio interferometers are an array of antennas capable of sampling the sky colle
   <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/array_of_arrays.jpg" height="200">
 </p>
 
-A naive approach to solve this problem would be to sample the Fourier domain at discrete points on a regular grid using the sampling function 
+A naive approach to solve this problem would be to sample the Fourier domain at discrete points on a regular grid (see next image on the right) using the sampling function 
+
+<p align="center">
+<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/sampling_function.png" height="50" width="250">
+</p>
+a weighting function W(u,v) and a convolution kernel C(u,v).
 
 <p align="center">
 <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/uv2.png" height="350" width="350">
 <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/uv2-gridding.png" height="350" width="350">
 </p>
 
-GPUVMEM is a framework that allows radio astronomers to do a process called image synthesis. This process takes Fourier space data taken by a radio-interferometer like ALMA, ATCA, VLA, or a set of radio-interferometers as EHT, and returns an image from a certain a radio source.
+If a an inverse Fourier transform of the gridded data is done then we would obtain a poor quality image due to the incomplete spatial sampling of the interferometric array. This image is called _dirty image_ and an example is shown below.
+
+**GPUVMEM** is a framework that allows radio astronomers to do image synthesis using a Bayesian approach to solve the inverse problem. This process takes Fourier space data taken by a radio-interferometer like ALMA, ATCA, VLA, or a set of radio-interferometers as EHT, and returns an image from a certain a radio source.
 
 <p align="center">
 <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/phi.png" height="50" width="350">
@@ -37,3 +44,5 @@ GPUVMEM is a framework that allows radio astronomers to do a process called imag
 where Inu0 is the image at reference frequency and alpha is the spectral index image.
 
 # How do I install it?
+## Requirements
+## Installation
