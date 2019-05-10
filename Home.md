@@ -10,6 +10,13 @@ Radio interferometers are an array of antennas capable of sampling the sky colle
 A naive approach to solve this problem would be to sample the Fourier domain at discrete points on a regular grid using the sampling function 
 
 <p align="center">
+<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/sampling_function.png" height="50" width="250">
+</p>
+a weighting function and a convolution kernel.
+
+If a an inverse Fourier transform of the gridded data is done then we would obtain a poor quality image due to the incomplete spatial sampling of the interferometric array. This image is called _dirty image_ and an example is shown below.
+
+<p align="center">
 <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/uv2.png" height="350" width="350">
 <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/uv2-gridding.png" height="350" width="350">
 </p>
