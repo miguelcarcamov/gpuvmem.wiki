@@ -44,3 +44,5 @@ If a an inverse Fourier transform of the gridded data is done then we would obta
 where Inu0 is the image at reference frequency and alpha is the spectral index image.
 
 # How do I install it?
+## Requirements
+## Installation
