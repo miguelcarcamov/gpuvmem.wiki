@@ -10,7 +10,7 @@ Radio interferometers are an array of antennas capable of sampling the sky colle
 Supposing that the uv-plane is completely sampled a simple relationship between image and data (van Cittert-Zernike theorem) can be expressed mathematically:
 
 <p align="center">
-<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/ft.png" height="200">
+<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/ft.png" width="400">
 </p>
 where A(x,y) is called primary beam and is the solid angle reception pattern of the individual antennas, V(u,v) are the visibilities in a certain (u,v) position and I(x,y) is the image in the pixel (x,y). In this case, a Fourier inversion can be applied to V(u,v) to recover I(x,y).
 
