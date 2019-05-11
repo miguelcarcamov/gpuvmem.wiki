@@ -1,13 +1,20 @@
 # What is GPUVMEM?
 
-Radio interferometers are an array of antennas capable of sampling the sky collecting radio signals from specific sources. Each antenna's signal is correlated with every other signal to produce sample of the sky image but on the Fourier domain. As it can be seen these noisy, irregular and sparse samples are a set of complex numbers in the uv plane called _visibilities_. The process of solving the problem of reconstruct an image from these data is called Image Synthesis.
+Radio interferometers are an array of antennas capable of sampling the sky collecting radio signals from specific sources. Each antenna's signal is correlated with every other signal to collect a large number of samples of the sky but on the uv-plane in order to cover the Fourier plane as much as possible. As it can be seen these noisy, irregular and sparse samples are a set of complex numbers in the uv plane called _visibilities_. Additionally, the process of solving the problem of reconstruct an image from these data is called Image Synthesis.
 
 <p align="center">
   <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/alma.jpg" height="200">
   <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/array_of_arrays.jpg" height="200">
 </p>
 
-A naive approach to solve this problem would be to sample the Fourier domain at discrete points on a regular grid (see next image on the right) using the sampling function 
+Supposing that the uv-plane is completely sampled a simple relationship between image and data (van Cittert-Zernike theorem) can be expressed mathematically:
+
+<p align="center">
+<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/ft.png" height="200">
+</p>
+where A(x,y) is called primary beam and is the solid angle reception pattern of the individual antennas, V(u,v) are the visibilities in a certain (u,v) position and I(x,y) is the image in the pixel (x,y). In this case, a Fourier inversion can be applied to V(u,v) to recover I(x,y).
+
+Since in a real scenario, radio-interferometers collect noisy and irregular samples of data, the problem is then not well defined. A naive approach to solve this problem would be to sample the Fourier domain at discrete points on a regular grid (see next image on the right) using the sampling function 
 
 <p align="center">
 <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/sampling_function.png" height="50" width="250">
@@ -19,7 +26,13 @@ a weighting function W(u,v) and a convolution kernel C(u,v).
 <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/uv2-gridding.png" height="350" width="350">
 </p>
 
-If a an inverse Fourier transform of the gridded data is done then we would obtain a poor quality image due to the incomplete spatial sampling of the interferometric array. This image is called _dirty image_ and an example is shown below.
+If a an inverse Fourier transform of the gridded data is done then we would obtain a poor quality image due to the incomplete spatial sampling of the interferometric array. This image is called _dirty image_ and an example of the protoplanetary disk HL-Tauri is shown below.
+
+<p align="center">
+<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/dirtyimage.png" height="250">
+</p>
+
+It is clear that this image is not useful to study the rings of the disk and to make conclusions about the planet formation in it. 
 
 **GPUVMEM** is a framework that allows radio astronomers to do image synthesis using a Bayesian approach to solve the inverse problem. This process takes Fourier space data taken by a radio-interferometer like ALMA, ATCA, VLA, or a set of radio-interferometers as EHT, and returns an image from a certain a radio source.
 
