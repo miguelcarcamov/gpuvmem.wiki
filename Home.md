@@ -32,9 +32,11 @@ If a an inverse Fourier transform of the gridded data is done then we would obta
 <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/dirtyimage.png" height="250">
 </p>
 
-It is clear that this image is not useful to study the rings of the disk and to make conclusions about the planet formation in it. 
+It is clear that this image is not useful to study the rings of the disk and to make conclusions about the planet formation in it.
 
-**GPUVMEM** is a framework that allows radio astronomers to do image synthesis using a Bayesian approach to solve the inverse problem. This process takes Fourier space data taken by a radio-interferometer like ALMA, ATCA, VLA, or a set of radio-interferometers as EHT, and returns an image from a certain a radio source.
+Many algorithms have been proposed for solving the image synthesis problem. A colloquially known procedure in radio astronomy is the CLEAN heuristic. Image reconstruction in CLEAN is performed in image plane using a convolution relationship, and it is quite efficiently implemented using Fast Fourier Transforms. However, this traditional approach incorporates a number of approximations and compromises. For example, the algorithm is supervised. This means that the user most of the times indicates iteratively in which region of the image the algorithm should focus. Also, statistical interpretation of resulting images and remaining artifacts are far to be described by a well founded theory.
+
+In this context, **GPUVMEM** is a framework that allows scientists and radio astronomers to do image synthesis using a Bayesian approach to solve the inverse problem. This process takes Fourier space data taken by a radio-interferometer like ALMA, ATCA, VLA, or a set of radio-interferometers as EHT, and returns an image from a certain a radio source.
 
 <p align="center">
 <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/phi.png" height="50" width="350">
