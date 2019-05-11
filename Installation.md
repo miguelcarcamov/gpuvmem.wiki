@@ -36,4 +36,4 @@ mkdir container # Make a directory in your workspace
 singularity shell --nv shub://miguelcarcamov/container_docker:casacore.gpuvmem.9.2 #Use this command for CUDA 9.2
 # singularity shell --nv shub://miguelcarcamov/container_docker:casacore.gpuvmem.10.0 #Use this command for CUDA 10.0
 ```
-The gpuvmem binary should be in `/gpuvmem/bin`.
+The **GPUVMEM** binary should be in `/gpuvmem/bin`.
