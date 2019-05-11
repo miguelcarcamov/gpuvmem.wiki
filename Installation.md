@@ -1,6 +1,6 @@
 # How do I install it?
 
-Currently **GPUVMEM** only works in systems with Linux-based operating systems and with at least a NVIDIA GPU.
+Currently **GPUVMEM** only works in systems with Linux-based operating systems and with at least one NVIDIA GPU.
 
 ## Requirements
 * git
