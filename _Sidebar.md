@@ -4,6 +4,7 @@
 * [Installation](https://github.com/miguelcarcamov/gpuvmem/wiki/Installation)
 * [Using GPUVMEM](https://github.com/miguelcarcamov/gpuvmem/wiki/Using-GPUVMEM)
 * [Examples](https://github.com/miguelcarcamov/gpuvmem/wiki/Examples)
+* [How to contribute](https://github.com/miguelcarcamov/gpuvmem/wiki/How-to-contribute)
 
 # Current developers
 * Miguel Cárcamo - The University of Manchester, Universidad de Santiago de Chile - miguel.carcamo@postgrad.manchester.ac.uk
