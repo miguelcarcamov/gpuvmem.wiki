@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/logos/logo2.png" height="200">
+</p>
+
 # What is GPUVMEM?
 
 Radio interferometers are an array of antennas capable of sampling the sky collecting radio signals from specific sources. Each antenna's signal is correlated with every other signal to collect a large number of samples of the sky but on the uv-plane in order to cover the Fourier plane as much as possible. As it can be seen these noisy, irregular and sparse samples are a set of complex numbers in the uv plane called _visibilities_. Additionally, the process of solving the problem of reconstruct an image from these data is called Image Synthesis.
