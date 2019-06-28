@@ -5,7 +5,8 @@
 4. **Parameterized reconstruction**: Although GPUVMEM requires a few parameters, it does not require user assistance during algorithm iteration. In this sense, we say GPUVMEM is an unsupervised image synthesis algorithm.
 5. **Regular grid-to-irregular grid approach**: An interpolation step is done to compute model visibilities from the 2D Fast Fourier transform of the image estimate to compare them directly with observed visibilities.
 6. **Gridding to speed up the reconstructions**: Gridding is the process of resampling visibility data into a regular grid. Usually this is done convolving the data with a kernel to avoid aliasing. Although convolutional kernels are not yet implemented in GPUVMEM, the gridding process reduce the amount of data and speeds up the algorithm reducing computation time.
-7. **Multi-frequency support**: Spectral dependency can introduce strong effects into image synthesis. In this implementation we use the following image representation for multi-frequency synthesis:
+7. **Degridding to study residual visibilities with CASA**: After convergence, if gridding is being used the algorithm will use a degridding by bilinear interpolation such that residual visibilities can be studied using NRAO CASA.   
+8. **Multi-frequency support**: Spectral dependency can introduce strong effects into image synthesis. In this implementation we use the following image representation for multi-frequency synthesis:
 
 <p align="center">
 <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/mfs.png" height="50" width="120">
