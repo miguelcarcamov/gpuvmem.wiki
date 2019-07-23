@@ -32,6 +32,8 @@ where Inu0 is the image at reference frequency and alpha is the spectral index i
   where Delta x and Delta y are the image pixel sizes.
 
   * Total Variation
-  
+  <p align="center">
+    <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/priors/tv.png" height="50" width="400">
+  </p>
   * Quadratic Penalization
   * Total Squared Variation
