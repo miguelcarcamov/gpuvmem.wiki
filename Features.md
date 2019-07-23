@@ -19,11 +19,11 @@ where Inu0 is the image at reference frequency and alpha is the spectral index i
   <p align="center">
   	<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/priors/entropy.png" height="50" width="200">
   </p>
-  The term eta enables the image to have non-positive values such that now the pixels values are bounded by:
+  Where G is the minimum value for your pixels and the term eta enables the image to have non-positive values such that pixels could be bounded by:
   <p align="center">
-  	<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/priors/bound.png" height="50" width="200">
+  	<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/priors/bound.png" height="20" width="100">
   </p>
-
+  By default, the eta value is: -1.0
 
   * Laplacian term
   * Total Variation
