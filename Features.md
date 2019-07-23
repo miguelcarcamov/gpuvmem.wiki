@@ -13,6 +13,7 @@
 <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/mfs.png" height="50" width="120">
 </p>
 where Inu0 is the image at reference frequency and alpha is the spectral index image.
+
 10. **Priors/regularization terms**: Since this problem does not have a unique solution. In fact, the number of solutions is infinite. Image/s can be regularized with different terms as:
   * Entropy
   * Laplacian term
