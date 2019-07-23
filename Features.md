@@ -17,7 +17,7 @@ where Inu0 is the image at reference frequency and alpha is the spectral index i
 10. **Priors/regularization terms**: Since this problem does not have a unique solution. In fact, the number of solutions is infinite. Image/s can be regularized with different terms as:
   * Entropy
   <p align="center">
-  	<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/entropy.png" height="50" width="120">
+  	<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/priors/entropy.png" height="50" width="120">
   </p>
 
   * Laplacian term
