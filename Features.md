@@ -14,7 +14,7 @@
 </p>
 where Inu0 is the image at reference frequency and alpha is the spectral index image.
 
-10. **Priors/regularization terms**: Since this problem does not have a unique solution. In fact, the number of solutions is infinite. Image/s can be regularized with different terms as:
+10. **Use of multiple priors/regularization terms**: Since this problem does not have a unique solution. Image/s can be regularized with different terms as:
   * Entropy
   <p align="center">
   	<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/priors/entropy.png" height="50" width="200">
@@ -26,6 +26,12 @@ where Inu0 is the image at reference frequency and alpha is the spectral index i
   By default, the eta value is: -1.0
 
   * Laplacian term
+  <p align="center">
+  	<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/priors/laplacian.png" height="100" width="400">
+  </p>
+  where Delta x and Delta y are the image pixel sizes.
+
   * Total Variation
+  
   * Quadratic Penalization
   * Total Squared Variation
