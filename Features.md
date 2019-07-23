@@ -43,5 +43,5 @@ where Inu0 is the image at reference frequency and alpha is the spectral index i
 
   * Total Squared Variation
   <p align="center">
-    <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/priors/stv.png" height="40" width="400">
+    <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/priors/tsv.png" height="40" width="400">
   </p>
