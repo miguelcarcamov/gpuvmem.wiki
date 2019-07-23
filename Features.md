@@ -35,7 +35,9 @@ where Inu0 is the image at reference frequency and alpha is the spectral index i
   <p align="center">
     <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/priors/tv.png" height="50" width="400">
   </p>
+
   * Quadratic Penalization
+  
   * Total Squared Variation
   <p align="center">
     <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/priors/stv.png" height="40" width="400">
