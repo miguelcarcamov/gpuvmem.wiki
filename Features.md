@@ -48,5 +48,5 @@ where Inu0 is the image at reference frequency and alpha is the spectral index i
 
   * L1 Norm
   <p align="center">
-    <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/priors/l1norm.png" height="40" width="400">
+    <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/priors/l1norm.png" height="40" width="150">
   </p>
