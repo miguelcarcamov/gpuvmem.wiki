@@ -19,6 +19,8 @@ where Inu0 is the image at reference frequency and alpha is the spectral index i
   <p align="center">
   	<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/priors/entropy.png" height="50" width="200">
   </p>
+  The term eta enables the image to have non-positive values such that now the pixels values are bounded by:
+ 
 
   * Laplacian term
   * Total Variation
