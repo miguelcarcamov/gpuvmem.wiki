@@ -4,6 +4,7 @@ Currently **GPUVMEM** only works in systems with Linux-based operating systems a
 
 ## Requirements
 * git
+* cmake
 * cfitsio
 * build-essential
 * casacore <= 5.4.0 (https://github.com/casacore/casacore, please make sure you have installed the github version, Ubuntu package doesn't work well since doesn't have the `put()` function). Additionally, if you are using version 5.4.0 of casacore, please compile using the flag NEWCASA=1.
@@ -24,7 +25,10 @@ make
 sudo make install
 git clone https://github.com/miguelcarcamov/gpuvmem.git
 cd gpuvmem
-make
+mkdir build
+cd build
+cmake ..
+make -j
 ```
 
 ### Using a Singularity container
