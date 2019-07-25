@@ -2,5 +2,5 @@ The project kanban can be visualized here: [GPUVMEM Project](https://github.com/
 
 - [ ] Add multi-MS feature
 - [ ] Reconstruct Stokes Q,U and V (Until now we only reconstruct Stokes I)
-- [ ] W-Projection
+- [ ] W-Projection/W-stacking
 - [ ] A-Projection
