@@ -7,7 +7,7 @@ Currently **GPUVMEM** only works in systems with Linux-based operating systems a
 * cmake >= 3.8
 * cfitsio
 * build-essential
-* casacore <= 5.4.0 (https://github.com/casacore/casacore, please make sure you have installed the github version, Ubuntu package doesn't work well since doesn't have the `put()` function). Additionally, if you are using version 5.4.0 of casacore, please compile using the flag NEWCASA=1.
+* casacore <= 5.4.0 (Use command git clone --single-branch --branch casa-5.4.0 to download the casacore version, please make sure you have installed the github version, Ubuntu package doesn't work well. Additionally, if you are using version 5.4.0 of casacore, please compile using the flag -DNEWCASA=1 in cmake.
 * CUDA 9.0, 9.1, 9.2 or 10.0
 * OpenMP
 
@@ -27,7 +27,7 @@ git clone https://github.com/miguelcarcamov/gpuvmem.git
 cd gpuvmem
 mkdir build
 cd build
-cmake ..
+cmake .. -DNEWCASA=1
 make -j
 ```
 
