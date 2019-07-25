@@ -1,1 +1,1 @@
-Credits: Ariel Marinkovic ALMA (ESO/NAOJ/NRAO). Paper II EHT Telescope. Logo GPUVMEM: Andrés Alarcón (http://www.andresalarcon.cl)
+Credits: Ariel Marinkovic ALMA (ESO/NAOJ/NRAO). Paper II EHT Telescope. GPUVMEM Logo: Andrés Alarcón (http://www.andresalarcon.cl)
