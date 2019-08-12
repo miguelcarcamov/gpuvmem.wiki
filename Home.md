@@ -13,17 +13,17 @@ Radio interferometers are an array of antennas capable of sampling the sky colle
 
 Supposing that the uv-plane is completely sampled a simple relationship between image and data (van Cittert-Zernike theorem) can be expressed mathematically:
 
-<p align="center">
-<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/ft.png" width="400">
-</p>
-where A(x,y) is called primary beam and is the solid angle reception pattern of the individual antennas, V(u,v) are the visibilities in a certain (u,v) position and I(x,y) is the image in the pixel (x,y). In this case, a Fourier inversion can be applied to V(u,v) to recover I(x,y).
+$$
+V(u,v) = \int_{\mathbb{R}^2} A(x,y)I(x,y)e^{-2\pi i(ux+vy)}dxdy
+$$
+where $A(x,y)$ is called primary beam and is the solid angle reception pattern of the individual antennas, $V(u,v)$ are the visibilities in a certain $(u,v)$ position and I(x,y) is the image in the pixel $(x,y)$. In this case, a Fourier inversion can be applied to $V(u,v)$ to recover $I(x,y)$.
 
-Since in a real scenario, radio-interferometers collect noisy and irregular samples of data, the problem is then not well defined. A naive approach to solve this problem would be to sample the Fourier domain at discrete points on a regular grid (see next image on the right) using the sampling function 
+Since in a real scenario, radio-interferometers collect noisy and irregular samples of data, the problem is then not well defined. A naive approach to solve this problem would be to sample the Fourier domain at discrete points on a regular grid (see next image on the right) using the sampling function
 
-<p align="center">
-<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/sampling_function.png" height="50" width="250">
-</p>
-a weighting function W(u,v) and a convolution kernel C(u,v).
+$$
+B(u,v) = \sum_k \Delta(u_k,v_k),
+$$
+a weighting function $W(u,v)$ and a convolution kernel $C(u,v)$.
 
 <p align="center">
 <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/uv2.png" height="350" width="350">
@@ -42,8 +42,8 @@ Many algorithms have been proposed for solving the image synthesis problem. A co
 
 In this context, **GPUVMEM** is a framework that allows scientists and radio astronomers to do image synthesis using a Bayesian approach to solve the inverse problem. This process takes Fourier space data taken by a radio-interferometer like ALMA, ATCA, VLA, or a set of radio-interferometers as EHT, and returns an image from a certain a radio source.
 
-<p align="center">
-<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/phi.png" height="50" width="350">
-</p>
+$$
+
+$$
 
 ***
