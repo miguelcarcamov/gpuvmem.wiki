@@ -50,3 +50,7 @@ where Inu0 is the image at reference frequency and alpha is the spectral index i
   <p align="center">
     <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/priors/l1norm.png" height="40" width="150">
   </p>
+
+11. Different gradient-based optimization algorithms to solve the inverse problem:
+  * Conjugate Gradient (Polak-Ribiere).
+  * Limited Memory Broyden–Fletcher–Goldfarb–Shanno (LBFGS).
