@@ -23,7 +23,7 @@ where <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/svgs/1ecffc6ba98f
   * Laplacian term
   <p align="center"><img src="https://github.com/miguelcarcamov/gpuvmem/wiki/svgs/2fe0873a8e91ca8f75eaf9ae73437e48.svg" align=middle width=339.70035pt height=26.30166pt/></p>
 
-  <p align="center"><img src="https://github.com/miguelcarcamov/gpuvmem/wiki/svgs/d9f04e7e1de0bf9bd191a9f72c7e4013.svg" align=middle width=230.89275pt height=38.973825pt/></p>
+  <p align="center"><img src="https://github.com/miguelcarcamov/gpuvmem/wiki/svgs/1a0d48406e0219e846b2ed2d1aa96adc.svg" align=middle width=244.134pt height=49.31553pt/></p>
   where <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/svgs/3919bbc84b8079e27194efe99a1f6a80.svg" align=middle width=23.09373pt height=22.46574pt/> and <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/svgs/6cdbd8b3d0f19eed7f05bab4480194ae.svg" align=middle width=22.34793pt height=22.46574pt/> are the image pixel sizes.
 
   * Total Variation

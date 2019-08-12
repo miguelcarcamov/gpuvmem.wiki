@@ -32,7 +32,7 @@ where $I_{\nu_0}$ is the image at reference frequency and alpha is the spectral 
   $$
 
   $$
-  \approx (\frac{\partial^2 I(x,y)}{\partial x^2} + \frac{\partial^2 I(x,y)}{\partial y^2})\Delta x \Delta y
+  \approx \Biggl(\frac{\partial^2 I(x,y)}{\partial x^2} + \frac{\partial^2 I(x,y)}{\partial y^2}\Biggr)\Delta x \Delta y
   $$
   where $\Delta x$ and $\Delta y$ are the image pixel sizes.
 
