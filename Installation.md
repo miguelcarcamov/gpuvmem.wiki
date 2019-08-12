@@ -39,8 +39,8 @@ Install Singularity, in this case we will follow the Linux instructions, but to 
 ```
 sudo apt install squashfs-tools
 VERSION=2.5.2
-wget https://github.com/singularityware/singularity/releases/download/<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/svgs/bcb08e4e805b18aaca1980121da1bd97.svg?invert_in_darkmode" align=middle width=189.221505pt height=24.6576pt/>VERSION.tar.gz
-tar xvf singularity-<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/svgs/132a6afc4c7f87393b221150559a85e2.svg?invert_in_darkmode" align=middle width=244.643355pt height=22.83138pt/>VERSION
+wget https://github.com/singularityware/singularity/releases/download/<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/svgs/bcb08e4e805b18aaca1980121da1bd97.svg" align=middle width=189.221505pt height=24.6576pt/>VERSION.tar.gz
+tar xvf singularity-<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/svgs/132a6afc4c7f87393b221150559a85e2.svg" align=middle width=244.643355pt height=22.83138pt/>VERSION
 ./configure --prefix=/usr/local
 make
 sudo make install
