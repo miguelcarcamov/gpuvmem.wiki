@@ -21,7 +21,7 @@ sudo apt-get install -y build-essential cmake gfortran g++ libncurses5-dev libre
 mkdir build
 cd build
 cmake ..
-make 
+make
 sudo make install
 git clone https://github.com/miguelcarcamov/gpuvmem.git
 cd gpuvmem
@@ -35,16 +35,7 @@ make -j
 
 We have created a recipe to use Singularity without worrying about installing CUDA and installing libraries. The container has gpuvmem compiled and all you need to work. Additionally, you can edit the recipe and add applications that you are interested in. To use the Singularity container, follow the next steps:
 
-Install Singularity, in this case we will follow the Linux instructions, but to install it on MAC see: [Singularity on MAC](https://singularity.lbl.gov/install-mac)
-```
-sudo apt install squashfs-tools
-VERSION=2.5.2
-wget https://github.com/singularityware/singularity/releases/download/<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/svgs/bcb08e4e805b18aaca1980121da1bd97.svg" align=middle width=189.221505pt height=24.6576pt/>VERSION.tar.gz
-tar xvf singularity-<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/svgs/132a6afc4c7f87393b221150559a85e2.svg" align=middle width=244.643355pt height=22.83138pt/>VERSION
-./configure --prefix=/usr/local
-make
-sudo make install
-```
+Install Singularity from here: http://singularity.lbl.gov/docs-installation.
 
 Now we can use Singularity to shell into the container
 ```

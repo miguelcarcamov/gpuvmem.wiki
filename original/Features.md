@@ -9,47 +9,52 @@
 8. **Degridding to study residual visibilities with CASA**: After convergence, if gridding is being used the algorithm will use a degridding by bilinear interpolation such that residual visibilities can be studied using NRAO CASA just like in CLEAN.   
 9. **Multi-frequency support**: Spectral dependency can introduce strong effects into image synthesis. In this implementation we use the following image representation for multi-frequency synthesis:
 
-<p align="center">
-<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/mfs.png" height="50" width="120">
-</p>
-where Inu0 is the image at reference frequency and alpha is the spectral index image.
+$$
+I_\nu = I_{\nu_0}\Biggl(\frac{\nu}{\nu_0}\Biggr)^\alpha
+$$
+
+where $I_{\nu_0}$ is the image at reference frequency and alpha is the spectral index image.
 
 10. **Use of multiple priors/regularization terms**: Since this problem does not have a unique solution. Image/s can be regularized with different terms as:
   * Entropy
-  <p align="center">
-  	<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/priors/entropy.png" height="50" width="200">
-  </p>
-  Where G is the minimum value for your pixels and the term eta enables the image to have non-positive values such that pixels could be bounded by:
-  <p align="center">
-  	<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/priors/bound.png" height="20" width="100">
-  </p>
-  By default, the eta value is: -1.0
+  $$
+  S = \sum_{i=0}^N I_i \log{\Biggl(\frac{I_i+(\eta+1)\cdot G}{G}\Biggr)}
+  $$
+  Where $G$ is the minimum value for your pixels and the term $\eta$ enables the image to have non-positive values such that pixels could be bounded by:
+  $$
+  I_i \geq -\eta \cdot G
+  $$
+  By default, the eta value is: $-1.0$
 
   * Laplacian term
-  <p align="center">
-  	<img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/priors/laplacian.png" height="100" width="400">
-  </p>
-  where Delta x and Delta y are the image pixel sizes.
+  $$
+  L = \sum I_{i-1,j} + I_{i+1,j} + I_{i,j-1} + I_{i,j+1} - 4\cdot I_{i,j}
+  $$
+
+  $$
+  \approx (\frac{\partial^2 I(x,y)}{\partial x^2} + \frac{\partial^2 I(x,y)}{\partial y^2})\Delta x \Delta y
+  $$
+  where $\Delta x$ and $\Delta y$ are the image pixel sizes.
 
   * Total Variation
-  <p align="center">
-    <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/priors/tv.png" height="50" width="400">
-  </p>
+  $$
+  \text{TV} = \sum \sqrt{|I_{i+1,j} - I_{i,j}|^2+|I_{i,j+1}-I_{i,j}|^2}
+  $$
 
   * Quadratic Penalization
-  <p align="center">
-    <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/priors/qp.png" height="40" width="600">
-  </p>
+  $$
+  \text{QP} = \sum (I_{i,j}-I_{i,j-1})^2 + (I_{i,j}-I_{i,j+1})^2 + (I_{i,j}-I_{i-1,j})^2 + (I_{i,j}-I_{i+1,j})^2
+  $$
 
   * Total Squared Variation
-  <p align="center">
-    <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/priors/tsv.png" height="40" width="400">
-  </p>
+  $$
+  \text{TSV} = \sum |I_{i+1,j}-I_{i,j}|^2 + |I_{i,j+1}-I_{i,j}|^2
+  $$
 
   * L1 Norm
-  <p align="center">
-    <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/images/priors/l1norm.png" height="40" width="150">
-  </p>
+  $$
+  \text{L1} = \sum |I_{i,j}|
+  $$
 
 11. Different gradient-based optimization algorithms to solve the inverse problem:
   * Conjugate Gradient (Polak-Ribiere).
