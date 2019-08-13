@@ -42,8 +42,15 @@ Many algorithms have been proposed for solving the image synthesis problem. A co
 
 In this context, **GPUVMEM** is a framework that allows scientists and radio astronomers to do image synthesis using a Bayesian approach to solve the inverse problem. This process takes Fourier space data taken by a radio-interferometer like ALMA, ATCA, VLA, or a set of radio-interferometers as EHT, and returns an image from a certain a radio source.
 
+Finally, the optimized objective function can have the form of:
+
 $$
 \Phi(I) = \sum_{\text{Data terms}} \chi^2_D(I) + \sum_{\text{Priors}} \lambda_P S_P(I)
 $$
 
+or
+
+$$
+\Phi(I_{\nu_0}, \alpha) = \sum_{\text{Data terms}} \chi^2_D(I_{\nu_0},\alpha) + \sum_{\text{Priors } I_{\nu_0}}\lambda_P S_P(I_{\nu_0}) + \sum_{\text{Priors } \alpha}\lambda_P S_P(\alpha)
+$$
 ***
