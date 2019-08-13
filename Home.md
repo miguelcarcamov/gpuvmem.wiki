@@ -44,5 +44,5 @@ Finally, the optimized objective function can have the form of:
 
 or
 
-<p align="center"><img src="https://github.com/miguelcarcamov/gpuvmem/wiki/svgs/f8fa9110347908fec47ab4983e0d104b.svg" align=middle width=518.4234pt height=41.013885pt/></p>
+<p align="center"><img src="https://github.com/miguelcarcamov/gpuvmem/wiki/svgs/0ae5ed7741cd2470ba138a21738ce40a.svg" align=middle width=576.6354pt height=41.013885pt/></p>
 ***
