@@ -53,4 +53,5 @@ or
 $$
 \Phi(I_{\nu_0}, \alpha) = \sum_{\text{Data terms}} \chi^2_D(I_{\nu_0},\alpha) + \sum_{\text{Priors } I_{\nu_0}}\lambda_P_{I_{\nu_0}} S_P_{I_{\nu_0}}(I_{\nu_0}) + \sum_{\text{Priors } \alpha}\lambda_P_\alpha S_P_\alpha(\alpha)
 $$
-***
+
+where $I_{\nu_0}$ is the continuum image at the frequency of reference of the dataset and $\alpha$ is the spectral index image.

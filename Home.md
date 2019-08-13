@@ -45,4 +45,5 @@ Finally, the optimized objective function can have the form of:
 or
 
 <p align="center"><img src="https://github.com/miguelcarcamov/gpuvmem/wiki/svgs/0ae5ed7741cd2470ba138a21738ce40a.svg" align=middle width=576.6354pt height=41.013885pt/></p>
-***
+
+where <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/svgs/1ecffc6ba98fb2ba5f87ecb887ab4755.svg" align=middle width=19.410435pt height=22.46574pt/> is the continuum image at the frequency of reference of the dataset and <img src="https://github.com/miguelcarcamov/gpuvmem/wiki/svgs/c745b9b57c145ec5577b82542b2df546.svg" align=middle width=10.5765pt height=14.15535pt/> is the spectral index image.
