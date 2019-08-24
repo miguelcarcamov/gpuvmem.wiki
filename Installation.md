@@ -8,7 +8,7 @@ Currently **GPUVMEM** only works in systems with Linux-based operating systems a
 * cfitsio
 * build-essential
 * casacore v3.1.2.
-* CUDA 9.0, 9.1, 9.2, 10.0 or 10.1
+* CUDA 9.0, 9.1, 9.2, 10.0 or 10.1 **Update 2**. Remember to add binaries and libraries to the **PATH** and **LD_LIBRARY_PATH** environment variables, respectively.
 * OpenMP
 
 ## Installation
