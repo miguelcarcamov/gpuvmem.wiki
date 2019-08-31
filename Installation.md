@@ -4,6 +4,7 @@ Currently **GPUVMEM** only works in systems with Linux-based operating systems a
 
 ## Requirements
 * git
+* git-lfs
 * cmake >= 3.8
 * cfitsio
 * build-essential
@@ -17,7 +18,7 @@ Currently **GPUVMEM** only works in systems with Linux-based operating systems a
 ```
 sudo apt install git git-flow -y
 git clone --single-branch --branch v3.1.2 https://github.com/casacore/casacore.git
-sudo apt-get install -y build-essential cmake gfortran g++ libncurses5-dev libreadline-dev flex bison libblas-dev liblapacke-dev libcfitsio-dev wcslib-dev libhdf5-serial-dev libfftw3-dev python-numpy libboost-python-dev libpython2.7-dev
+sudo apt-get install -y build-essential cmake gfortran g++ libncurses5-dev libreadline-dev flex bison libblas-dev liblapacke-dev libcfitsio-dev wcslib-dev libhdf5-serial-dev libfftw3-dev python-numpy libboost-python-dev libpython2.7-dev git-lfs
 mkdir build
 cd build
 cmake ..
